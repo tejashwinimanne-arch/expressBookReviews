@@ -1,0 +1,14 @@
+GitHub Repository Fork Verification
+
+Repository: https://github.com/tejaswinimanne-arch/expressBookReviews
+
+cURL command: curl.exe -L
+https://api.github.com/repos/tejaswinimanne-arch/expressBookReviews
+
+Fork information: The GitHub repository page identifies
+expressBookReviews as forked from:
+ibm-developer-skills-network/expressBookReviews
+
+Note: This file records the repository and the cURL command. To include
+the exact raw cURL response required by the assignment, run the command
+in your terminal and paste its output below this note before submitting.
